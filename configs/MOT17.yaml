@@ -1,0 +1,8 @@
+# MOT17 (HF 镜像 ling1016/MOT17, FRCNN 变体)
+# 目录结构: images/{train,val}/MOT17-XX-FRCNN/{img1, gt/gt.txt}
+path: D:/datasets/MOT17
+train: images/train
+val: images/val
+nc: 1
+names:
+  0: pedestrian

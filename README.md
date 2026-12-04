@@ -8,11 +8,12 @@
 
 ## Roadmap
 
-- [ ] 街景视频跟踪 demo（YOLOv8s + ByteTrack）
-- [ ] MOT17 验证集 MOTA / IDF1 指标
+- [x] 街景视频跟踪 demo（YOLOv8s + ByteTrack）
+- [x] MOT17 验证集 MOTA / IDF1 / HOTA（基线：MOTA 22.6 / IDF1 44.1 / HOTA 37.8，见 docs/metrics.md）
+- [ ] 检测器 MOT 微调 + 阈值调优（预计 MOTA 提升 30~50 点）
 - [ ] ByteTrack vs BoT-SORT 关联器对比
-- [ ] demo gif 与 README 定稿
-- [ ] 推送 GitHub
+- [x] demo gif 与 README
+- [x] 推送 GitHub
 
 ## 快速开始
 
