@@ -1,6 +1,6 @@
 # yolov8-bytetrack-tracking
 
-基于 YOLOv8 检测 + ByteTrack 关联的多目标跟踪项目（**进行中**）。
+基于 YOLOv8 检测 + ByteTrack 关联的多目标跟踪项目（demo 与 MOT17 官方指标已完成）。
 
 > 仓库：https://github.com/Hearzn21/yolov8-bytetrack-tracking（待推送）
 > 环境：复用 P1 项目 venv（`D:\cv\steel-defect-detection\.venv`）
