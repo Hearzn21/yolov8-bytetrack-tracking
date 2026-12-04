@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# 运行产物
+runs/
+*.pt
+*.engine
+
+# demo 输入视频（大文件不进 git）
+assets/*.mp4
