@@ -14,9 +14,9 @@
 - [x] ByteTrack vs BoT-SORT：BoT-SORT 更优（MOTA 68.8 / IDF1 70.0）
 - [x] demo gif 与 README
 - [x] 推送 GitHub
-- [ ] 第三关联器 OC-SORT 对比（进行中）
-- [ ] 检测置信度阈值消融（0.10/0.25/0.40，进行中）
-- [ ] 轨迹可视化 demo（进行中）
+- [x] 第三关联器 OC-SORT 对比（✅ 完成：BoT-SORT 最优 MOTA 68.9，见 docs/metrics.md）
+- [x] 检测置信度阈值消融（✅ 完成：提交阈值 0.40 最优 67.94）
+- [x] 轨迹可视化 demo（✅ 完成：assets/track_trails.mp4/gif）
 
 ## 快速开始
 

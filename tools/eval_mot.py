@@ -17,7 +17,9 @@ def main():
     ap.add_argument("--out", default="runs/mot_eval/results/ByteTrack/data")
     ap.add_argument("--tracker", default="bytetrack.yaml")
     ap.add_argument("--imgsz", type=int, default=640)
-    ap.add_argument("--conf", type=float, default=0.25)
+    ap.add_argument("--conf", type=float, default=0.1)
+    ap.add_argument("--min-submit-conf", type=float, default=0.0,
+                    help="提交级置信度阈值：只写入分数不低于该值的检测框（MOTChallenge 标准分数消融）")
     args = ap.parse_args()
 
     model = YOLO(args.weights)
@@ -43,6 +45,8 @@ def main():
             ids = r.boxes.id.int().cpu().numpy()
             confs = r.boxes.conf.cpu().numpy()
             for i in range(len(ids)):
+                if confs[i] < args.min_submit_conf:
+                    continue
                 x, y, w, h = xywh[i]
                 # MOT 格式要求左上角坐标 (ultralytics xywh 是中心点, 需转换)
                 # frame, id, x_tl, y_tl, w, h, conf, -1, -1, -1
