@@ -6,6 +6,17 @@
 > 环境：复用 P1 项目 venv（`D:\cv\steel-defect-detection\.venv`）
 > 评估数据：[MOT17](https://motchallenge.net/data/MOT17/)（HF 镜像 ling1016/MOT17）
 
+## 结果速览
+
+| 方案 | MOTA | IDF1 | HOTA |
+| --- | --- | --- | --- |
+| COCO 预训练 + ByteTrack（基线） | 22.6 | 44.1 | 37.8 |
+| MOT 域微调 + ByteTrack | 67.2 | 66.5 | 57.7 |
+| **MOT 域微调 + BoT-SORT（最优）** | **68.9** | **69.7** | **60.4** |
+| MOT 域微调 + ByteTrack（阈值 0.40） | 67.9 | 66.8 | 57.8 |
+
+> 完整数字与消融分析见 docs/metrics.md（官方 trackeval 工具评估，MOT17-FRCNN 全 7 序列）。
+
 ## Roadmap
 
 - [x] 街景视频跟踪 demo（YOLOv8s + ByteTrack）
