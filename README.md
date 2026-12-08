@@ -14,6 +14,7 @@
 | MOT 域微调 + ByteTrack | 67.2 | 66.5 | 57.7 |
 | **MOT 域微调 + BoT-SORT（最优）** | **68.9** | **69.7** | **60.4** |
 | MOT 域微调 + ByteTrack（阈值 0.40） | 67.9 | 66.8 | 57.8 |
+| MOT 域微调 + DeepSORT | 66.9 | 64.7 | 55.8 |
 
 > 完整数字与消融分析见 docs/metrics.md（官方 trackeval 工具评估，MOT17-FRCNN 全 7 序列）。
 
@@ -28,6 +29,7 @@
 - [x] 第三关联器 OC-SORT 对比（✅ 完成：BoT-SORT 最优 MOTA 68.9，见 docs/metrics.md）
 - [x] 检测置信度阈值消融（✅ 完成：提交阈值 0.40 最优 67.94）
 - [x] 轨迹可视化 demo（✅ 完成：assets/track_trails.mp4/gif）
+- [x] DeepSORT 第四关联器对比（✅ 完成：MOTA 66.9 垫底，运动模型优于外观模型，见 docs/metrics.md）
 
 ## 快速开始
 

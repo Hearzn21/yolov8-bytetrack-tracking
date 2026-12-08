@@ -30,8 +30,9 @@
 | **BoT-SORT** | **68.91** | **69.71** | **60.44** |
 | ByteTrack | 67.19 | 66.19 | 57.59 |
 | OC-SORT | 67.11 | 66.34 | 57.09 |
+| DeepSORT（mobilenet ReID） | 66.89 | 64.71 | 55.81 |
 
-**结论**：BoT-SORT 全面最优（MOTA 较 ByteTrack +1.7、IDF1 +3.5），其相机运动补偿（GMC）与外观特征融合在密集行人场景收益明显；OC-SORT 与 ByteTrack 接近。
+**结论**：BoT-SORT 全面最优（MOTA 较 ByteTrack +1.7、IDF1 +3.5），其相机运动补偿（GMC）与外观特征融合在密集行人场景收益明显；OC-SORT 与 ByteTrack 接近；**DeepSORT 垫底**——外观特征（ReID）在密集遮挡场景可靠性低于运动模型，且每帧逐框特征提取使推理更慢（实测约 0.1s/帧 GPU，仍高于纯运动模型的开销）。
 
 ## 四、总体结论
 
